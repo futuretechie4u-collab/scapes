@@ -60,7 +60,7 @@ Created comprehensive design system in `src/index.css`:
    - Placeholder logos (ready for real logos)
 
 3. **Core Values**
-   - Engineering First
+   - Your Success is our Mission
    - Innovation Driven
    - Quality Assured
    - Lightning Fast

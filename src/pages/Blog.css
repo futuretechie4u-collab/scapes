@@ -115,10 +115,8 @@
     justify-content: center;
     color: var(--dark-700);
     font-size: 3rem;
-    background-image: linear-gradient(135deg, var(--dark-800) 25%, transparent 25%), linear-gradient(225deg, var(--dark-800) 25%, transparent 25%), linear-gradient(45deg, var(--dark-800) 25%, transparent 25%), linear-gradient(315deg, var(--dark-800) 25%, transparent 25%);
-    background-position: 10px 0, 10px 0, 0 0, 0 0;
-    background-size: 20px 20px;
-    background-repeat: repeat;
+    background-color: var(--dark-800);
+    /* Removed gradient pattern */
 }
 
 .blog-category-badge {
@@ -232,7 +230,7 @@
 }
 
 .newsletter-container {
-    background: linear-gradient(135deg, var(--primary-900), var(--dark-900));
+    background: var(--primary-900);
     padding: 3rem;
     border-radius: var(--radius-2xl);
     border: 1px solid var(--primary-900);

@@ -10,7 +10,25 @@ import Blog from './pages/Blog'
 import Careers from './pages/Careers'
 import Contact from './pages/Contact'
 
+import { useState, useEffect } from 'react'
+import Preloader from './components/Preloader'
+
 function App() {
+  const [loading, setLoading] = useState(true)
+
+  useEffect(() => {
+    // Simulate initial loading time for branding effect
+    const timer = setTimeout(() => {
+      setLoading(false)
+    }, 1800) // Slightly longer than the 1.5s animation
+
+    return () => clearTimeout(timer)
+  }, [])
+
+  if (loading) {
+    return <Preloader />
+  }
+
   return (
     <Router>
       <Routes>

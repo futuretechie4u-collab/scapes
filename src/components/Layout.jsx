@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react'
 import { Link, Outlet, useLocation } from 'react-router-dom'
 import { Search, Menu, X, ChevronDown } from 'lucide-react'
 import './Layout.css'
+import logo from '../assets/no-bg-icon.png'
 
 const Layout = () => {
   const [isScrolled, setIsScrolled] = useState(false)
@@ -34,24 +35,11 @@ const Layout = () => {
         <div className={`navbar-pill ${isScrolled ? 'scrolled' : ''}`}>
           <Link to="/" className="navbar-logo">
             <div className="logo-icon">
-              <svg
-                width="24"
-                height="24"
-                viewBox="0 0 24 24"
-                fill="none"
-                xmlns="http://www.w3.org/2000/svg"
-              >
-                <path
-                  d="M3 3L21 21M21 3L3 21M12 3V21M3 12H21"
-                  stroke="white"
-                  strokeWidth="2"
-                  strokeLinecap="round"
-                />
-              </svg>
+              <img src={logo} alt="CODESCAPE Logo" className="logo-img" />
             </div>
             <div className="logo-text">
               <span className="logo-brand">CODESCAPE</span>
-              <span className="logo-sub">Engineering First</span>
+              <span className="logo-sub">Your Success is our Mission</span>
             </div>
           </Link>
 
@@ -129,28 +117,17 @@ const Layout = () => {
             <div className="footer-brand">
               <div className="footer-logo">
                 <div className="footer-logo-icon">
-                  <svg
-                    width="24"
-                    height="24"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    xmlns="http://www.w3.org/2000/svg"
-                  >
-                    <path
-                      d="M3 3L21 21M21 3L3 21M12 3V21M3 12H21"
-                      stroke="white"
-                      strokeWidth="2"
-                      strokeLinecap="round"
-                    />
-                  </svg>
+                  <img src={logo} alt="CODESCAPE Logo" className="logo-img" />
                 </div>
                 <span className="footer-logo-text">CODESCAPE</span>
               </div>
               <p className="footer-description">
-                Where Creativity Meets Technology. Your Success is our Mission.
+                To be a leading and trusted technology partner, recognized for innovation, quality, and
+                an enduring passion for excellence.
               </p>
               <p className="footer-tagline">
-                Engineering-first technology partner focused on innovation, excellence, quality, and reliability.
+                "To deliver value through innovation, technological excellence and quality, ensuring every
+                CODESCAPE solution is reliable, scalable, and impactful."
               </p>
             </div>
 

@@ -125,7 +125,7 @@ const Home = () => {
               <div className="value-icon primary">
                 <Code2 />
               </div>
-              <h3 className="value-title">Engineering First</h3>
+              <h3 className="value-title">Your Success is our Mission</h3>
               <p className="value-description">
                 Built on solid technical foundations with best practices and scalable architecture.
               </p>

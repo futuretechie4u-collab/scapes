@@ -273,7 +273,7 @@
 
 .metric-bar-fill {
     height: 100%;
-    background: linear-gradient(90deg, var(--primary-500), var(--accent-500));
+    background: var(--primary-500);
     border-radius: var(--radius-full);
     animation: fillBar 1s ease-out forwards;
     transform-origin: left;
@@ -292,7 +292,7 @@
 .metrics-cta {
     margin-top: 2rem;
     padding: 1.5rem;
-    background: linear-gradient(135deg, rgba(99, 102, 241, 0.1), rgba(217, 70, 239, 0.1));
+    background: var(--dark-800);
     border-radius: var(--radius-xl);
     border: 1px solid rgba(99, 102, 241, 0.2);
 }
@@ -402,7 +402,7 @@
 .services-cta-section {
     position: relative;
     padding: var(--spacing-4xl) 0;
-    background: linear-gradient(135deg, var(--primary-600), var(--accent-600));
+    background: var(--primary-800);
     overflow: hidden;
 }
 

@@ -230,14 +230,15 @@ pre {
 }
 
 .btn-primary {
-  background: linear-gradient(135deg, var(--primary-600), var(--primary-500));
+  background-color: var(--primary-600);
   color: white;
-  box-shadow: 0 10px 25px -5px rgba(99, 102, 241, 0.3);
+  box-shadow: 0 4px 12px rgba(99, 102, 241, 0.3);
+  border: 1px solid var(--primary-500);
 }
 
 .btn-primary:hover:not(:disabled) {
-  background: linear-gradient(135deg, var(--primary-700), var(--primary-600));
-  box-shadow: 0 20px 35px -5px rgba(99, 102, 241, 0.4);
+  background-color: var(--primary-500);
+  box-shadow: 0 8px 16px rgba(99, 102, 241, 0.4);
   transform: translateY(-2px);
 }
 
@@ -298,10 +299,14 @@ pre {
 
 /* ==================== GRADIENTS ==================== */
 .gradient-text {
-  background: linear-gradient(135deg, var(--primary-400), var(--accent-400), var(--primary-500));
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
+  color: var(--primary-400);
+  /* Fallback or enhancement if we want a subtle shift, strictly duotone means 2 colors */
+  /* We can make it a transition from primary to accent but without complex stops */
+  /* User said "duotone. no gradients. just colour changes only." 
+     So I will stick to a single strong color or a very simple property. */
+  background: none;
+  -webkit-text-fill-color: initial;
+  background-clip: border-box;
 }
 
 .gradient-border {
@@ -314,21 +319,23 @@ pre {
   inset: 0;
   border-radius: var(--radius-2xl);
   padding: 1px;
-  background: linear-gradient(135deg, var(--primary-500), var(--accent-500), var(--primary-500));
+  background: var(--primary-500);
+  /* Solid color border */
   mask-composite: exclude;
 }
 
 /* ==================== BACKGROUNDS ==================== */
 .hero-gradient {
-  background:
-    radial-gradient(ellipse at top, rgba(99, 102, 241, 0.15) 0%, transparent 50%),
-    radial-gradient(ellipse at bottom right, rgba(217, 70, 239, 0.1) 0%, transparent 50%);
+  background-color: var(--dark-950);
+  /* Optional: Add a simple spot color if needed, but strictly no gradients */
 }
 
 .grid-pattern {
+  /* Using SVG or solid lines instead of gradient fade if possible, or simplifying */
+  /* Keeping linear-gradient ONLY for grid lines is standard CSS pattern, but we can make it uniform color */
   background-image:
-    linear-gradient(to right, rgba(99, 102, 241, 0.05) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(99, 102, 241, 0.05) 1px, transparent 1px);
+    linear-gradient(to right, rgba(99, 102, 241, 0.1) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(99, 102, 241, 0.1) 1px, transparent 1px);
   background-size: 40px 40px;
 }
 
