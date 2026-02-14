@@ -70,13 +70,14 @@
     font-family: 'Space Grotesk', sans-serif;
     letter-spacing: -0.02em;
     color: var(--dark-50);
+    line-height: 1.2;
 }
 
 .logo-sub {
     font-size: 0.625rem;
     color: var(--dark-400);
     font-weight: 500;
-    letter-spacing: 0.1em;
+    letter-spacing: 0.05em;
     text-transform: uppercase;
 }
 

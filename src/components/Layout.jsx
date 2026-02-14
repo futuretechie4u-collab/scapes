@@ -136,7 +136,7 @@ const Layout = () => {
               <h3>Quick Links</h3>
               <ul className="footer-links">
                 <li><Link to="/services">Services</Link></li>
-                <li><Link to="/case-studies">Case Studies</Link></li>
+                <li><Link to="/case-studies">Cases</Link></li>
                 <li><Link to="/blog">Blog</Link></li>
                 <li><Link to="/careers">Careers</Link></li>
               </ul>
