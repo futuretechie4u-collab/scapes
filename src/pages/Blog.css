@@ -1,0 +1,303 @@
+/* ==================== BLOG PAGE STYLES ==================== */
+
+.blog-page {
+    padding-top: 2rem;
+}
+
+/* ==================== HERO SECTION ==================== */
+.blog-hero {
+    position: relative;
+    text-align: center;
+    padding: 6rem 0;
+    overflow: hidden;
+}
+
+.blog-title {
+    font-size: clamp(2.5rem, 6vw, 4.5rem);
+    font-weight: 700;
+    line-height: 1.1;
+    margin-bottom: 1.5rem;
+    color: var(--dark-50);
+}
+
+.blog-subtitle {
+    font-size: clamp(1rem, 2vw, 1.25rem);
+    color: var(--dark-300);
+    max-width: 42rem;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+/* ==================== CONTENT SECTION ==================== */
+.section-blog-content {
+    padding: 4rem 0;
+}
+
+/* Category Filter */
+.category-filter {
+    display: flex;
+    gap: 1rem;
+    overflow-x: auto;
+    padding-bottom: 1rem;
+    margin-bottom: 3rem;
+    scrollbar-width: none;
+    /* Hide standard scrollbar */
+}
+
+.category-filter::-webkit-scrollbar {
+    display: none;
+    /* Hide Chrome/Safari/Opera scrollbar */
+}
+
+.category-btn {
+    padding: 0.5rem 1rem;
+    border-radius: var(--radius-full);
+    background-color: var(--dark-800);
+    color: var(--dark-300);
+    font-size: 0.875rem;
+    font-weight: 500;
+    border: 1px solid var(--dark-700);
+    cursor: pointer;
+    transition: all var(--transition-base);
+    white-space: nowrap;
+}
+
+.category-btn.active,
+.category-btn:hover {
+    background-color: var(--primary-500);
+    color: white;
+    border-color: var(--primary-400);
+}
+
+/* Blog Grid */
+.blog-list {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+}
+
+@media (min-width: 768px) {
+    .blog-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 1024px) {
+    .blog-list {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* Blog Card */
+.blog-card {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--dark-800);
+    border-radius: var(--radius-xl);
+    border: 1px solid var(--dark-700);
+    overflow: hidden;
+    transition: all var(--transition-base);
+}
+
+.blog-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-xl);
+    border-color: var(--primary-500);
+}
+
+.blog-card-image {
+    height: 200px;
+    background-color: var(--dark-900);
+    /* Placeholder for image */
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--dark-700);
+    font-size: 3rem;
+    background-image: linear-gradient(135deg, var(--dark-800) 25%, transparent 25%), linear-gradient(225deg, var(--dark-800) 25%, transparent 25%), linear-gradient(45deg, var(--dark-800) 25%, transparent 25%), linear-gradient(315deg, var(--dark-800) 25%, transparent 25%);
+    background-position: 10px 0, 10px 0, 0 0, 0 0;
+    background-size: 20px 20px;
+    background-repeat: repeat;
+}
+
+.blog-category-badge {
+    position: absolute;
+    top: 1rem;
+    left: 1rem;
+    padding: 0.25rem 0.75rem;
+    background-color: rgba(99, 102, 241, 0.9);
+    color: white;
+    font-size: 0.75rem;
+    font-weight: 600;
+    border-radius: var(--radius-full);
+    backdrop-filter: blur(4px);
+}
+
+.blog-card-content {
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.blog-meta {
+    display: flex;
+    gap: 1rem;
+    font-size: 0.75rem;
+    color: var(--dark-400);
+    margin-bottom: 0.75rem;
+}
+
+.blog-meta span {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+}
+
+.blog-card-title {
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 0.75rem;
+    line-height: 1.4;
+}
+
+.blog-card-title a {
+    color: var(--dark-50);
+    text-decoration: none;
+    transition: color var(--transition-base);
+}
+
+.blog-card-title a:hover {
+    color: var(--primary-400);
+}
+
+.blog-card-excerpt {
+    font-size: 0.9375rem;
+    color: var(--dark-300);
+    margin-bottom: 1.5rem;
+    line-height: 1.6;
+    flex-grow: 1;
+}
+
+.blog-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: auto;
+    padding-top: 1rem;
+    border-top: 1px solid var(--dark-700);
+}
+
+.blog-author {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.875rem;
+    color: var(--dark-300);
+}
+
+.author-avatar {
+    width: 2rem;
+    height: 2rem;
+    border-radius: 50%;
+    background-color: var(--dark-700);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--dark-50);
+    font-weight: 600;
+}
+
+.read-more-link {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+    font-size: 0.875rem;
+    color: var(--primary-400);
+    font-weight: 500;
+    transition: all var(--transition-base);
+}
+
+.read-more-link:hover {
+    gap: 0.5rem;
+    color: var(--primary-300);
+}
+
+/* ==================== NEWSLETTER SECTION ==================== */
+.newsletter-section {
+    padding: 6rem 0;
+    background-color: var(--dark-900);
+    margin-top: 4rem;
+}
+
+.newsletter-container {
+    background: linear-gradient(135deg, var(--primary-900), var(--dark-900));
+    padding: 3rem;
+    border-radius: var(--radius-2xl);
+    border: 1px solid var(--primary-900);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+@media (min-width: 768px) {
+    .newsletter-container {
+        flex-direction: row;
+        text-align: left;
+        justify-content: space-between;
+        padding: 4rem;
+    }
+}
+
+.newsletter-content {
+    margin-bottom: 2rem;
+    position: relative;
+    z-index: 10;
+}
+
+@media (min-width: 768px) {
+    .newsletter-content {
+        margin-bottom: 0;
+        max-width: 50%;
+    }
+}
+
+.newsletter-content h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    color: white;
+}
+
+.newsletter-content p {
+    color: var(--primary-200);
+    font-size: 1.125rem;
+}
+
+.newsletter-form {
+    display: flex;
+    gap: 0.5rem;
+    width: 100%;
+    max-width: 400px;
+    position: relative;
+    z-index: 10;
+}
+
+.newsletter-form .input {
+    flex-grow: 1;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-color: rgba(255, 255, 255, 0.2);
+    color: white;
+}
+
+.newsletter-form .input::placeholder {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.newsletter-form .input:focus {
+    background-color: rgba(255, 255, 255, 0.2);
+    border-color: white;
+}

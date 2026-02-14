@@ -1,0 +1,272 @@
+/* ==================== CAREERS PAGE STYLES ==================== */
+
+.careers-page {
+    padding-top: 2rem;
+}
+
+/* ==================== HERO SECTION ==================== */
+.careers-hero {
+    position: relative;
+    text-align: center;
+    padding: 6rem 0;
+    overflow: hidden;
+}
+
+.career-hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 1rem;
+    border-radius: var(--radius-full);
+    background-color: rgba(99, 102, 241, 0.1);
+    color: var(--primary-400);
+    font-size: 0.875rem;
+    font-weight: 500;
+    margin-bottom: 2rem;
+    margin: 0 auto 2rem auto;
+}
+
+.careers-hero-title {
+    font-size: clamp(2.5rem, 6vw, 4.5rem);
+    font-weight: 700;
+    line-height: 1.1;
+    margin-bottom: 1.5rem;
+    color: var(--dark-50);
+}
+
+.careers-hero-subtitle {
+    font-size: clamp(1rem, 2vw, 1.25rem);
+    color: var(--dark-300);
+    max-width: 42rem;
+    margin: 0 auto 3rem auto;
+    line-height: 1.6;
+}
+
+.careers-stats {
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+    flex-wrap: wrap;
+}
+
+.career-stat-item {
+    text-align: center;
+}
+
+.career-stat-value {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 0.25rem;
+}
+
+.career-stat-label {
+    font-size: 0.875rem;
+    color: var(--dark-400);
+}
+
+/* ==================== VALUES SECTION ==================== */
+.values-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+}
+
+@media (min-width: 768px) {
+    .values-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 1024px) {
+    .values-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+.value-title {
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+.value-desc {
+    color: var(--dark-400);
+    line-height: 1.6;
+}
+
+/* ==================== BENEFITS SECTION ==================== */
+.benefits-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+}
+
+@media (min-width: 768px) {
+    .benefits-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 1024px) {
+    .benefits-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+.benefit-icon-wrapper {
+    width: 3rem;
+    height: 3rem;
+    border-radius: var(--radius-xl);
+    background-color: rgba(99, 102, 241, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--primary-400);
+    margin-bottom: 1.5rem;
+}
+
+.benefit-title {
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 0.75rem;
+    color: var(--dark-50);
+}
+
+.benefit-desc {
+    color: var(--dark-300);
+    line-height: 1.6;
+}
+
+/* ==================== JOBS LIST SECTION ==================== */
+.jobs-list {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.job-card {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    padding: 2rem;
+    border-radius: var(--radius-xl);
+    background-color: var(--dark-800);
+    border: 1px solid var(--dark-700);
+    transition: all var(--transition-base);
+}
+
+@media (min-width: 768px) {
+    .job-card {
+        flex-direction: row;
+        align-items: flex-start;
+        justify-content: space-between;
+    }
+}
+
+.job-content {
+    flex: 1;
+}
+
+.job-header {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.job-icon-wrapper {
+    width: 3rem;
+    height: 3rem;
+    border-radius: var(--radius-lg);
+    background-color: rgba(99, 102, 241, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--primary-400);
+    flex-shrink: 0;
+}
+
+.job-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    color: var(--dark-50);
+}
+
+.job-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    font-size: 0.875rem;
+    color: var(--dark-400);
+}
+
+.job-meta span {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+}
+
+.job-description {
+    color: var(--dark-300);
+    margin-bottom: 1.5rem;
+    line-height: 1.6;
+}
+
+.job-requirements {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.requirement-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.5rem;
+    font-size: 0.875rem;
+    color: var(--dark-400);
+}
+
+.requirement-item svg {
+    color: var(--primary-400);
+    flex-shrink: 0;
+    margin-top: 0.125rem;
+}
+
+.job-apply-btn {
+    align-self: flex-start;
+    white-space: nowrap;
+}
+
+/* ==================== CTA SECTION ==================== */
+.career-cta-section {
+    position: relative;
+    padding: 6rem 0;
+    background: linear-gradient(135deg, var(--primary-600), var(--accent-600));
+    overflow: hidden;
+}
+
+.cta-title {
+    font-size: clamp(2rem, 5vw, 3rem);
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    color: white;
+}
+
+.cta-subtitle {
+    font-size: clamp(1rem, 2vw, 1.25rem);
+    color: rgba(255, 255, 255, 0.9);
+    margin-bottom: 2rem;
+    max-width: 42rem;
+    margin: 0 auto;
+}
+
+.career-cta-section .btn-white {
+    background-color: white;
+    color: var(--primary-600);
+}
+
+.career-cta-section .btn-white:hover {
+    background-color: var(--dark-50);
+}

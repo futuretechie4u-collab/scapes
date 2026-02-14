@@ -1,0 +1,533 @@
+/* ==================== SERVICES PAGE STYLES ==================== */
+
+.services-page {
+    min-height: 100vh;
+    width: 100%;
+}
+
+/* ==================== SERVICES HERO ==================== */
+.services-hero {
+    position: relative;
+    padding: var(--spacing-4xl) 0;
+    overflow: hidden;
+}
+
+.services-hero-content {
+    position: relative;
+    z-index: 10;
+    text-align: center;
+    max-width: 56rem;
+    margin: 0 auto;
+}
+
+.services-hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 1rem;
+    border-radius: var(--radius-full);
+    background-color: rgba(99, 102, 241, 0.1);
+    border: 1px solid rgba(99, 102, 241, 0.2);
+    color: var(--primary-400);
+    font-size: 0.875rem;
+    font-weight: 500;
+    margin-bottom: 2rem;
+}
+
+.services-hero-badge svg {
+    width: 1rem;
+    height: 1rem;
+}
+
+.services-hero-title {
+    font-size: clamp(2.5rem, 6vw, 4rem);
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    line-height: 1.1;
+}
+
+.services-hero-subtitle {
+    font-size: clamp(1.125rem, 2vw, 1.25rem);
+    color: var(--dark-300);
+    margin-bottom: 3rem;
+    max-width: 48rem;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.6;
+}
+
+.services-hero-features {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+    .services-hero-features {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+.hero-feature-card {
+    text-align: center;
+    padding: 1.5rem;
+}
+
+.hero-feature-icon {
+    width: 2rem;
+    height: 2rem;
+    color: var(--primary-400);
+    margin: 0 auto 0.5rem;
+}
+
+.hero-feature-label {
+    font-size: 0.875rem;
+    font-weight: 500;
+}
+
+/* ==================== SERVICES LISTING ==================== */
+.services-listing {
+    padding: var(--spacing-4xl) 0;
+    background-color: rgba(13, 17, 23, 0.3);
+}
+
+.services-list {
+    display: flex;
+    flex-direction: column;
+    gap: 6rem;
+}
+
+.service-item {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 3rem;
+    align-items: start;
+}
+
+@media (min-width: 1024px) {
+    .service-item {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .service-item.reverse .service-info {
+        order: 2;
+    }
+
+    .service-item.reverse .service-metrics {
+        order: 1;
+    }
+}
+
+/* Service Info */
+.service-header {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+}
+
+.service-icon-wrapper {
+    width: 3rem;
+    height: 3rem;
+    border-radius: var(--radius-xl);
+    background-color: rgba(99, 102, 241, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.service-icon-wrapper svg {
+    width: 1.5rem;
+    height: 1.5rem;
+    color: var(--primary-400);
+}
+
+.service-header-text h2 {
+    font-size: 1.875rem;
+    font-weight: 700;
+    margin-bottom: 0.25rem;
+}
+
+.service-tagline {
+    color: var(--primary-400);
+    font-size: 0.875rem;
+}
+
+.service-description {
+    color: var(--dark-300);
+    font-size: 1.125rem;
+    margin-bottom: 1.5rem;
+    line-height: 1.7;
+}
+
+.service-section-title {
+    font-weight: 600;
+    margin-bottom: 0.75rem;
+    color: var(--dark-200);
+    font-size: 1rem;
+}
+
+.service-features-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+@media (min-width: 640px) {
+    .service-features-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+.service-feature-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.5rem;
+}
+
+.service-feature-item svg {
+    width: 1.25rem;
+    height: 1.25rem;
+    color: var(--primary-400);
+    flex-shrink: 0;
+    margin-top: 0.125rem;
+}
+
+.service-feature-item span {
+    color: var(--dark-300);
+    font-size: 0.875rem;
+}
+
+.service-technologies {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.tech-badge {
+    padding: 0.25rem 0.75rem;
+    background-color: rgba(33, 37, 41, 0.5);
+    border: 1px solid var(--dark-700);
+    border-radius: var(--radius-full);
+    font-size: 0.75rem;
+    font-family: 'JetBrains Mono', monospace;
+    color: var(--dark-300);
+}
+
+.service-cta-btn {
+    display: inline-flex;
+}
+
+/* Service Metrics */
+.service-metrics {
+    position: sticky;
+    top: 8rem;
+}
+
+.metrics-card {
+    padding: 1.5rem;
+}
+
+.metrics-title {
+    font-weight: 600;
+    margin-bottom: 1.5rem;
+    color: var(--dark-200);
+}
+
+.metrics-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.metric-item {
+    display: flex;
+    flex-direction: column;
+}
+
+.metric-header {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    margin-bottom: 0.5rem;
+}
+
+.metric-label {
+    font-size: 0.875rem;
+    color: var(--dark-400);
+}
+
+.metric-value {
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.metric-bar {
+    height: 0.5rem;
+    background-color: var(--dark-800);
+    border-radius: var(--radius-full);
+    overflow: hidden;
+}
+
+.metric-bar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, var(--primary-500), var(--accent-500));
+    border-radius: var(--radius-full);
+    animation: fillBar 1s ease-out forwards;
+    transform-origin: left;
+}
+
+@keyframes fillBar {
+    from {
+        transform: scaleX(0);
+    }
+
+    to {
+        transform: scaleX(1);
+    }
+}
+
+.metrics-cta {
+    margin-top: 2rem;
+    padding: 1.5rem;
+    background: linear-gradient(135deg, rgba(99, 102, 241, 0.1), rgba(217, 70, 239, 0.1));
+    border-radius: var(--radius-xl);
+    border: 1px solid rgba(99, 102, 241, 0.2);
+}
+
+.metrics-cta-header {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 0.75rem;
+}
+
+.metrics-cta-icon {
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: var(--radius-lg);
+    background-color: rgba(99, 102, 241, 0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.metrics-cta-icon svg {
+    width: 1.5rem;
+    height: 1.5rem;
+    color: var(--primary-400);
+}
+
+.metrics-cta-text {
+    flex: 1;
+}
+
+.metrics-cta-title {
+    font-weight: 600;
+    margin-bottom: 0.125rem;
+}
+
+.metrics-cta-subtitle {
+    font-size: 0.75rem;
+    color: var(--dark-400);
+}
+
+.metrics-cta-link {
+    color: var(--primary-400);
+    font-size: 0.875rem;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25rem;
+    transition: color var(--transition-base);
+}
+
+.metrics-cta-link:hover {
+    color: var(--primary-300);
+}
+
+.metrics-cta-link svg {
+    width: 1rem;
+    height: 1rem;
+}
+
+/* ==================== PROCESS SECTION ==================== */
+.process-section {
+    padding: var(--spacing-4xl) 0;
+}
+
+.process-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+    .process-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 1024px) {
+    .process-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+.process-card {
+    text-align: center;
+}
+
+.process-step {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+.process-title {
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.process-description {
+    color: var(--dark-400);
+    font-size: 0.875rem;
+    line-height: 1.6;
+}
+
+/* ==================== SERVICES CTA SECTION ==================== */
+.services-cta-section {
+    position: relative;
+    padding: var(--spacing-4xl) 0;
+    background: linear-gradient(135deg, var(--primary-600), var(--accent-600));
+    overflow: hidden;
+}
+
+.services-cta-content {
+    position: relative;
+    z-index: 10;
+    text-align: center;
+}
+
+.services-cta-title {
+    font-size: clamp(2.25rem, 5vw, 3rem);
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    color: white;
+}
+
+.services-cta-subtitle {
+    font-size: clamp(1.125rem, 2vw, 1.25rem);
+    color: rgba(255, 255, 255, 0.9);
+    margin-bottom: 2rem;
+    max-width: 42rem;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.services-cta-buttons {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+
+@media (min-width: 640px) {
+    .services-cta-buttons {
+        flex-direction: row;
+    }
+}
+
+.btn-white {
+    background-color: white;
+    color: var(--primary-600);
+    box-shadow: var(--shadow-xl);
+}
+
+.btn-white:hover {
+    background-color: var(--dark-50);
+}
+
+.btn-outline-white {
+    background-color: transparent;
+    color: white;
+    border: 2px solid white;
+}
+
+.btn-outline-white:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* ==================== RESPONSIVE ADJUSTMENTS ==================== */
+@media (max-width: 1023px) {
+    .service-metrics {
+        position: static;
+    }
+
+    .services-list {
+        gap: 4rem;
+    }
+}
+
+@media (max-width: 640px) {
+    .services-hero-features {
+        gap: 1rem;
+    }
+
+    .service-item {
+        gap: 2rem;
+    }
+
+    .process-grid {
+        gap: 1rem;
+    }
+}
+
+/* ==================== ANIMATIONS ==================== */
+@media (prefers-reduced-motion: no-preference) {
+    .service-item {
+        opacity: 0;
+        transform: translateY(30px);
+        animation: slideUp 0.6s ease-out forwards;
+    }
+
+    .service-item:nth-child(1) {
+        animation-delay: 0.1s;
+    }
+
+    .service-item:nth-child(2) {
+        animation-delay: 0.2s;
+    }
+
+    .service-item:nth-child(3) {
+        animation-delay: 0.3s;
+    }
+
+    .service-item:nth-child(4) {
+        animation-delay: 0.4s;
+    }
+
+    .service-item:nth-child(5) {
+        animation-delay: 0.5s;
+    }
+
+    .service-item:nth-child(6) {
+        animation-delay: 0.6s;
+    }
+
+    .service-item:nth-child(7) {
+        animation-delay: 0.7s;
+    }
+
+    .service-item:nth-child(8) {
+        animation-delay: 0.8s;
+    }
+
+    .service-item:nth-child(9) {
+        animation-delay: 0.9s;
+    }
+}
